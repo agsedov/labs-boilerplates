@@ -34,7 +34,7 @@ def total_distance(k, b, xs, ys):
     for i in range(n):
         x = xs[i]
         y = ys[i]
-        s += 0 # TODO: Прибавить к сумме расстояние от точки (x,y) до прямой y=kx+b  (kx-y-b=0)
+        s += 0 # TODO: Прибавить к сумме расстояние от точки (x,y) до прямой y=kx+b  (kx-y+b=0)
     return s
 
 # ---------------- fit (records trajectory) ----------------
